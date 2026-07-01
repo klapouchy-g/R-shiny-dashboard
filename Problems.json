@@ -1,0 +1,43 @@
+{
+  "problem1": {
+    "function_name": "add_numbers",
+    "test_cases": [
+      {
+        "input": [1, 2],
+        "expected": 3
+      },
+      {
+        "input": [10, 20],
+        "expected": 30
+      },
+      {
+        "input": [-5, 5],
+        "expected": 0
+      }
+    ]
+  },
+  "Objective_test": {
+    "objective_questions": {
+      "question": "What is 2+2?",
+      "options": ["2", "4", "6", "1", "A chicken"],
+      "answer": "4"
+    }
+  },
+  "Objective 2": {
+    "objective_questions": {
+      "question": "What is this?",
+      "options": ["a joke", "2", "4", "5"],
+      "answer": "a joke"
+    }
+  },
+  "Problem 3": {
+    "function_name": "function",
+    "test_cases": [
+      {
+        "input": [1, 2],
+        "expected": 3
+      }
+    ],
+    "description": "adada"
+  }
+}
